@@ -1,0 +1,17 @@
+# TODO list for rmt
+
+## Receive 
+
+ * On and Off checking
+ * Configuration via constructor at the moment it is static
+ * Check repeat ?
+ * Check what is not needed via RMT and ifdef it.
+
+## General 
+  * IRremoteESP8266.h check what is needed an what not
+
+## Sending
+  * On and off 
+  * Configuration via constructor at the moment it is static
+
+
