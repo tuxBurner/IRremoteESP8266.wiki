@@ -16,6 +16,8 @@
   * IrTimer.h not needed make it not compile when in rmt mode
   * // TODO RMT: SEND THIS TO !
   * check other sendGeneric
+  * modulation
+  * _dutycycle
   * enableIROut seth hz on rmt
 
 
